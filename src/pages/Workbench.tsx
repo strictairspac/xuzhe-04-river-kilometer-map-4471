@@ -8,6 +8,7 @@ import FieldInput from '../components/FieldInput'
 import ResultPanel from '../components/ResultPanel'
 import ScenarioPicker from '../components/ScenarioPicker'
 import SectionHead from '../components/SectionHead'
+import BasisStrip from '../components/BasisStrip'
 
 export default function Workbench() {
   const { items, role, runs } = useWorkspace()
@@ -26,6 +27,7 @@ export default function Workbench() {
   }
   return <main>
     <SectionHead title={meta.modules[2]} hint="选择方案与输入记录，生成可以复核的结果。" />
+    <BasisStrip compact />
     <div className="work-grid">
       <form className="panel" noValidate onSubmit={event => {
         event.preventDefault()

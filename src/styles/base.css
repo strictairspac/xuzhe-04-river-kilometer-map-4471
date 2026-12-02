@@ -38,7 +38,7 @@ p { color: var(--muted); line-height: 1.65; }
 .app-button.secondary { background: var(--panel) !important; border: 1px solid var(--line) !important; color: var(--fg) !important; }
 .app-button:hover:enabled { filter: brightness(.94); }
 .app-button:disabled, button:disabled { opacity: .5; cursor: default; }
-.pill { display: inline-flex; align-items: center; column-gap: 7px; font-size: 12px; padding: 3px 8px; white-space: nowrap; color: var(--muted); background: var(--panel-strong); border-radius: 2px; }
+.pill { display: inline-flex; align-items: center; column-gap: 7px; font-size: 12px; padding: 3px 8px; white-space: nowrap; color: var(--muted); background: var(--panel-strong); border-radius: 2px; text-transform: none; }
 .pill::before { content: ''; display: inline-block; width: 6px; height: 6px; background: currentColor; border-radius: 50%; }
 .pill.good { color: var(--good); }
 .pill.warn { color: var(--warn); }
